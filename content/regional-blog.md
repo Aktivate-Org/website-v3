@@ -56,3 +56,6 @@ Seed topics (use as starting points, then go longer-tail):
 - 2026-11-25 · Brazil · businesses · marketing de influência para pequenas empresas · Marketing de influência para pequenas empresas: como começar com pouco orçamento · marketing-de-influencia-para-pequenas-empresas.md
 - 2026-11-25 · Philippines · creators · how to get brand deals philippines · How to Get Brand Deals in the Philippines: A Step-by-Step Guide for Small Creators · how-to-get-brand-deals-in-the-philippines.md
 - 2026-11-25 · Indonesia · businesses · cara cari influencer untuk bisnis · Cara Cari Influencer untuk Bisnis: Panduan Praktis buat UMKM · cara-cari-influencer-untuk-bisnis.md
+- 2026-12-02 · Brazil · creators · mídia kit para influenciador · Mídia kit para influenciador: o que colocar e como montar o seu em uma tarde · midia-kit-para-influenciador.md
+- 2026-12-02 · Philippines · businesses · how much do influencers charge in the philippines · How Much Do Influencers Charge in the Philippines? A Pricing Guide for Small Businesses · how-much-do-influencers-charge-in-the-philippines.md
+- 2026-12-02 · Indonesia · creators · cara menghasilkan uang dari tiktok · Cara Menghasilkan Uang dari TikTok di Indonesia: 5 Jalur yang Benar-benar Bisa Dicoba · cara-menghasilkan-uang-dari-tiktok.md
