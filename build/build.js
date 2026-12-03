@@ -296,6 +296,13 @@ require('./blog.js').build({
     footer: chrome.renderInst('Footer', {}, 'mk/Footer#0'),
     scripts: pageScripts([comps.Nav], false, false),
   }));
+  require('./notfound.js').build({
+    OUT, SITE_URL, shell,
+    styles: headStyles([comps.Nav.helmet, comps.Footer.helmet]),
+    nav: chrome.renderInst('Nav', { open: 'none' }, 'nf/Nav#0'),
+    footer: chrome.renderInst('Footer', {}, 'nf/Footer#0'),
+    scripts: pageScripts([comps.Nav], false, false),
+  });
   fs.writeFileSync(path.join(OUT, 'assets', 'market-banner.js'), marketBanner());
   // Images for blog posts that we host ourselves : content/blog-images → /blog-images/
   const BI = path.join(__dirname, '..', 'content', 'blog-images');
