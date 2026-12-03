@@ -95,7 +95,7 @@ function prep(name, src) {
   // Links that need a real destination. Edit these in one place.
   const LINKS = {
     signup: APP_URL, login: APP_URL, refer: APP_URL, access: APP_URL,
-    'shop-signup': SHOP_URL, claim: SHOP_URL, 'reports-app': 'https://reports.useaktivate.com',
+    'shop-signup': SHOP_URL, claim: SHOP_URL, 'reports-app': APP_URL + '/#/b/reports',
     contact: SALES, sales: SALES, 'creator-help': 'mailto:creators@useaktivate.com', 'sales-help': SALES + '?subject=Campaign%20support', book: SALES + '?subject=Aktivate%20demo', careers: SALES + '?subject=Customer%20Growth%20Associate',
     blog: '/blog/', alternatives: '/alternatives/',
     instagram: 'https://www.instagram.com/useaktivate', tiktok: 'https://www.tiktok.com/@useaktivate',

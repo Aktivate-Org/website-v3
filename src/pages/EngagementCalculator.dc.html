@@ -200,7 +200,7 @@ input::placeholder{color:#8A869A}
 </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"apiBase":{"editor":"text","default":"https://reports.useaktivate.com"},"$preview":{"width":1440,"height":4200}}'>
+<script type="text/x-dc" data-dc-script data-props='{"apiBase":{"editor":"text","default":"https://app.useaktivate.com"},"$preview":{"width":1440,"height":4200}}'>
 class Component extends DCLogic {
 constructor(props) {
 super(props);
@@ -223,7 +223,7 @@ if (!handle) { this.setState({ status: 'error', error: 'Type a handle first, lik
 if (this.timer) clearInterval(this.timer);
 this.timer = setInterval(function () { self.setState({ tick: self.state.tick + 1 }); }, 2200);
 this.setState({ status: 'loading', error: '', result: null, tick: 0 });
-var base = String(this.props.apiBase || 'https://reports.useaktivate.com').replace(/\/+$/, '');
+var base = String(this.props.apiBase || 'https://app.useaktivate.com').replace(/\/+$/, '');
 var url = base + '/api/public/engagement?platform=' + encodeURIComponent(s.platform) + '&handle=' + encodeURIComponent(handle);
 var done = function (state) { clearInterval(self.timer); self.timer = null; self.setState(state); };
 fetch(url).then(function (r) {
