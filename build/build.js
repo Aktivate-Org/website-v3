@@ -99,7 +99,7 @@ function prep(name, src) {
     contact: SALES, sales: SALES, 'creator-help': 'mailto:creators@useaktivate.com', 'sales-help': SALES + '?subject=Campaign%20support', book: SALES + '?subject=Aktivate%20demo', careers: SALES + '?subject=Customer%20Growth%20Associate',
     blog: '/blog/', alternatives: '/alternatives/',
     instagram: 'https://www.instagram.com/useaktivate', tiktok: 'https://www.tiktok.com/@useaktivate',
-    x: 'https://x.com/useaktivate', whatsapp: 'https://chat.whatsapp.com/KyOL3vkMOtLFESGUqSpsqY', linkedin: 'https://www.linkedin.com/company/aktivate-inc/',
+    x: 'https://x.com/useaktivate', 'wa-us': 'https://wa.me/15088175091', 'wa-ng': 'https://wa.me/2348072834406', whatsapp: 'https://chat.whatsapp.com/KyOL3vkMOtLFESGUqSpsqY', linkedin: 'https://www.linkedin.com/company/aktivate-inc/',
   };
   // These leave the site, so they open in a new tab and the visitor keeps their place on useaktivate.com.
   const NEW_TAB = new Set(['instagram', 'tiktok', 'x', 'whatsapp', 'linkedin']);
