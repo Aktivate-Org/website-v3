@@ -92,6 +92,44 @@ services:
       - type: redirect
         source: /blog/content-creation-tools-elevate-your-digital-marketing-strategy/
         destination: /blog/
+      # Blog addresses Google still shows that have no post under that name any more (Search Console, Dec 2026):
+      # 301 each to the post that replaced it so its ranking carries over instead of a 404.
+      - type: redirect
+        source: /blog/how-much-to-charge-as-an-influencer-in-nigeria
+        destination: /blog/how-much-should-you-charge-as-an-influencer-in-nigeria/
+      - type: redirect
+        source: /blog/how-much-to-charge-as-an-influencer-in-nigeria/
+        destination: /blog/how-much-should-you-charge-as-an-influencer-in-nigeria/
+      - type: redirect
+        source: /blog/regras-de-publi-conar-guia-para-criadores
+        destination: /blog/regras-de-publi-conar-2026/
+      - type: redirect
+        source: /blog/regras-de-publi-conar-guia-para-criadores/
+        destination: /blog/regras-de-publi-conar-2026/
+      - type: redirect
+        source: /blog/black-friday-creator-marketing-nigeria
+        destination: /blog/black-friday-creator-marketing-checklist/
+      - type: redirect
+        source: /blog/black-friday-creator-marketing-nigeria/
+        destination: /blog/black-friday-creator-marketing-checklist/
+      - type: redirect
+        source: /blog/brands-work-with-creators-aktivate
+        destination: /blog/2-ways-brands-can-work-with-creators-on-aktivate/
+      - type: redirect
+        source: /blog/brands-work-with-creators-aktivate/
+        destination: /blog/2-ways-brands-can-work-with-creators-on-aktivate/
+      - type: redirect
+        source: /blog/sochitel-onefootball-creator-campaign-results
+        destination: /blog/aktivate-partners-with-sochitel-uk-to-give-african-creators-a-new-way-to-earn/
+      - type: redirect
+        source: /blog/sochitel-onefootball-creator-campaign-results/
+        destination: /blog/aktivate-partners-with-sochitel-uk-to-give-african-creators-a-new-way-to-earn/
+      - type: redirect
+        source: /blog/import-bumpa-shopify-products-shoplink-black-friday
+        destination: /blog/what-is-shoplink/
+      - type: redirect
+        source: /blog/import-bumpa-shopify-products-shoplink-black-friday/
+        destination: /blog/what-is-shoplink/
     headers:
       - path: /assets/*
         name: Cache-Control
