@@ -59,3 +59,6 @@ Seed topics (use as starting points, then go longer-tail):
 - 2026-12-02 · Brazil · creators · mídia kit para influenciador · Mídia kit para influenciador: o que colocar e como montar o seu em uma tarde · midia-kit-para-influenciador.md
 - 2026-12-02 · Philippines · businesses · how much do influencers charge in the philippines · How Much Do Influencers Charge in the Philippines? A Pricing Guide for Small Businesses · how-much-do-influencers-charge-in-the-philippines.md
 - 2026-12-02 · Indonesia · creators · cara menghasilkan uang dari tiktok · Cara Menghasilkan Uang dari TikTok di Indonesia: 5 Jalur yang Benar-benar Bisa Dicoba · cara-menghasilkan-uang-dari-tiktok.md
+- 2026-12-09 · Brazil · businesses · quanto cobra um influenciador · Quanto cobra um influenciador em 2026? Guia de preços para pequenas empresas · quanto-cobra-um-influenciador.md
+- 2026-12-09 · Philippines · creators · how to earn on tiktok in the philippines · How to Earn on TikTok in the Philippines: What Actually Pays in 2026 · how-to-earn-on-tiktok-in-the-philippines.md
+- 2026-12-09 · Indonesia · businesses · rate card influencer indonesia · Rate Card Influencer Indonesia 2026: Kisaran Harga dan Cara Bacanya buat UMKM · rate-card-influencer-indonesia.md
