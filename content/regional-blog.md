@@ -62,3 +62,6 @@ Seed topics (use as starting points, then go longer-tail):
 - 2026-12-09 · Brazil · businesses · quanto cobra um influenciador · Quanto cobra um influenciador em 2026? Guia de preços para pequenas empresas · quanto-cobra-um-influenciador.md
 - 2026-12-09 · Philippines · creators · how to earn on tiktok in the philippines · How to Earn on TikTok in the Philippines: What Actually Pays in 2026 · how-to-earn-on-tiktok-in-the-philippines.md
 - 2026-12-09 · Indonesia · businesses · rate card influencer indonesia · Rate Card Influencer Indonesia 2026: Kisaran Harga dan Cara Bacanya buat UMKM · rate-card-influencer-indonesia.md
+- 2026-12-16 · Brazil · creators · como ganhar dinheiro no tiktok · Como ganhar dinheiro no TikTok em 2026: os caminhos que funcionam para criadores brasileiros · como-ganhar-dinheiro-no-tiktok.md
+- 2026-12-16 · Philippines · businesses · ugc creator philippines · UGC Creators in the Philippines: How Small Businesses Can Get Content That Actually Sells · ugc-creators-philippines.md
+- 2026-12-16 · Indonesia · creators · cara menghasilkan uang dari instagram · Cara Menghasilkan Uang dari Instagram: Panduan Realistis buat Kreator Indonesia · cara-menghasilkan-uang-dari-instagram.md
