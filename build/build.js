@@ -184,7 +184,8 @@ for (const name of pages) {
 function pageScripts(ship, erPopup, marketNudge = true) {
   return `
 <script src="/assets/currency.js"></script>
-<script src="/assets/consent.js" defer></script>` + (marketNudge ? `
+<script src="/assets/consent.js" defer></script>
+<script src="/assets/track.js" defer></script>` + (marketNudge ? `
 <script src="/assets/market-banner.js" defer></script>
 <script src="/assets/geo.js" defer></script>` : '') + (erPopup ? `
 <script src="/assets/er-popup.js" defer></script>` : '') + (ship.length ? `
@@ -198,6 +199,33 @@ new D.Page(defs).hydrate();})();</script>` : '');
    Dismissable; remembered for 30 days. Never shown on the country pages themselves. */
 /* "Africa and the Global South" becomes "Nigeria and the Global South" (or Brazil, Kenya…) for visitors in a market
    we're in, from the browser's time zone (no lookups, nothing stored). Search engines and everyone else see the default. */
+/* Google Analytics events for the actions that matter (mark them as key events in GA → Admin → Events):
+   sign_up_click   a "Get started" / sign-up / log-in link to the Hub or ShopLink (account_type, destination, cta)
+   generate_lead   a business contacting sales (email or WhatsApp)
+   calculator_used someone using a free tool (rate or engagement calculator), once per visit to the tool */
+function trackScript() {
+  return String.raw`(function(){
+function t(n,p){try{if(window.gtag)gtag('event',n,Object.assign({page_path:location.pathname},p||{}));}catch(e){}}
+var path=location.pathname, brandish=/brand|business|agenc|sme|pricing|report|campaign|shoplink-business|go\/shoplink/i.test(path);
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+  var h=a.getAttribute('href')||'',txt=(a.textContent||'').replace(/\s+/g,' ').trim().slice(0,40);
+  var hub=/^https?:\/\/app\.useaktivate\.com/i.test(h),shop=/^https?:\/\/shop\.useaktivate\.com\/(login|signup|creator|business)/i.test(h);
+  if(hub||shop){
+    var login=/\blog ?in\b|sign ?in|entrar|masuk|connexion/i.test(txt)&&!/sign ?up|get started|start|join|create|cadastr|daftar/i.test(txt);
+    var type=/role=brand|business|brand/i.test(h+' '+txt)||brandish?'business':'creator';
+    t(login?'login_click':'sign_up_click',{destination:hub?'hub':'shoplink',account_type:type,cta:txt});return;
+  }
+  if(/^mailto:(sales|hello|partners)@/i.test(h)||/wa\.me\/(15088175091|2348072834406)/.test(h))t('generate_lead',{channel:/^mailto/i.test(h)?'email':'whatsapp',cta:txt});
+},true);
+if(/^\/([a-z]{2}\/)?tools\//.test(path)){
+  var used=false,once=function(){if(used)return;used=true;t('calculator_used',{tool:path.replace(/\/$/,'').split('/').pop()});};
+  document.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('input,select'))once();},true);
+  document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('button'))once();},true);
+}
+})();`;
+}
+
 function geoScript() {
   const TZ = [
     ['^Africa/Lagos$', 'Nigeria'], ['^Africa/Nairobi$', 'Kenya'], ['^Africa/Accra$', 'Ghana'], ['^Africa/Johannesburg$', 'South Africa'],
@@ -325,6 +353,7 @@ require('./blog.js').build({
   });
   fs.writeFileSync(path.join(OUT, 'assets', 'market-banner.js'), marketBanner());
   fs.writeFileSync(path.join(OUT, 'assets', 'geo.js'), geoScript());
+  fs.writeFileSync(path.join(OUT, 'assets', 'track.js'), trackScript());
   // Images for blog posts that we host ourselves : content/blog-images → /blog-images/
   const BI = path.join(__dirname, '..', 'content', 'blog-images');
   if (fs.existsSync(BI)) { fs.mkdirSync(path.join(OUT, 'blog-images'), { recursive: true }); for (const f of fs.readdirSync(BI)) if (/\.(png|jpe?g|webp|gif)$/i.test(f)) fs.copyFileSync(path.join(BI, f), path.join(OUT, 'blog-images', f)); }
