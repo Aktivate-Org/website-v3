@@ -23,10 +23,10 @@ const ROUTES = {
   Storefront: '/example-shop/', ShopLinkBusiness: '/go/shoplink/', Hub: APP_URL, EngagementCalculator: '/tools/engagement-rate-calculator/', RateCalculator: '/tools/influencer-rate-calculator/', Privacy: '/privacy/', Terms: '/terms/',
 };
 const META = {
-  Main: ['Aktivate — Get paid to create | Influencer marketing in Nigeria & Africa', 'Land paid brand campaigns and run your own shop from one link. Built for creators in Nigeria, Kenya, Ghana and South Africa.'],
+  Main: ['Aktivate — Get paid to create | Influencer marketing in Nigeria, Africa & the Global South', 'Land paid brand campaigns and run your own shop from one link. Built for creators in Nigeria, Africa and across the Global South.'],
   CreatorsCampaigns: ['Paid brand deals for creators in Nigeria — Aktivate Collaboration Hub', 'Apply to paid brand campaigns from banks, sportswear, beauty, food and telco brands. Free to join.'],
   CreatorsShopLink: ['ShopLink: turn your link in bio into a store — Aktivate', 'Turn your link in bio into a real store. Earn 10–50% commission on every sale.'],
-  Brands: ['Influencer marketing platform for brands in Nigeria & Africa — Aktivate', 'Run creator campaigns and turn 50,000+ verified African creators into your sales team.'],
+  Brands: ['Influencer marketing platform for brands in Nigeria, Africa & the Global South — Aktivate', 'Run creator campaigns and turn 50,000+ verified creators across Africa and the Global South into your sales team.'],
   SMEs: ['Influencer marketing for SMEs in Nigeria, pay per sale — Aktivate', 'Get creators selling for your business. Pay commission only when you make a sale.'],
   Agencies: ['Influencer sourcing & campaign reports for agencies — Aktivate', 'Source creators for every client and turn post links into client-ready reports.'],
   Pricing: ['Pricing: influencer campaigns, no subscriptions — Aktivate', 'Pay per campaign, per product or per report. No subscriptions.'],
@@ -34,7 +34,7 @@ const META = {
     ['style="width: 390px; height: 1560px; box-sizing: border-box; background: #5331E8;', 'style="width: 100%; max-width: 440px; min-height: 100vh; margin: 0 auto; box-sizing: border-box; background: #5331E8;'],
     ['body{margin:0}', 'body{margin:0;background:#3A1FC2}'],
   ],
-  About: ['About Aktivate — the creator marketing platform for fast-growing creator markets', 'We’re building the payday for everyday creators. 51,400+ creators and $3M+ paid out across Africa, now opening in Brazil, the Philippines and Indonesia.'],
+  About: ['About Aktivate — the go-to creator platform for the Global South', 'We’re building the payday for everyday creators. 51,400+ creators and $3M+ paid out across Africa, now opening in Brazil, the Philippines and Indonesia.'],
   EngagementCalculator: ['Free engagement rate calculator for Instagram & TikTok — Aktivate', 'Check any Instagram or TikTok handle and see its engagement rate, average likes and comments, and how it compares to creators the same size. Free, no sign-up.'],
   RateCalculator: ['Influencer rate calculator: what nano & micro creators charge — Aktivate', 'Free influencer rate calculator for creators with 1K–50K followers. See what to charge for a post, Reel, TikTok or Story in naira, shillings, rand, pesos, reais and rupiah.'],
   Terms: ['Terms of Use — Aktivate', 'The terms for using Aktivate: campaigns, ShopLink, Aktivate Reports, fees, payouts and content rights, under Nigerian law.'],
@@ -185,7 +185,8 @@ function pageScripts(ship, erPopup, marketNudge = true) {
   return `
 <script src="/assets/currency.js"></script>
 <script src="/assets/consent.js" defer></script>` + (marketNudge ? `
-<script src="/assets/market-banner.js" defer></script>` : '') + (erPopup ? `
+<script src="/assets/market-banner.js" defer></script>
+<script src="/assets/geo.js" defer></script>` : '') + (erPopup ? `
 <script src="/assets/er-popup.js" defer></script>` : '') + (ship.length ? `
 <script src="/assets/morphdom.min.js"></script>
 <script src="/assets/dc-lite.js"></script>
@@ -195,6 +196,25 @@ new D.Page(defs).hydrate();})();</script>` : '');
 
 /* A small bar for visitors in Brazil, the Philippines or Indonesia (by time zone) pointing to their country page.
    Dismissable; remembered for 30 days. Never shown on the country pages themselves. */
+/* "Africa and the Global South" becomes "Nigeria and the Global South" (or Brazil, Kenya…) for visitors in a market
+   we're in, from the browser's time zone (no lookups, nothing stored). Search engines and everyone else see the default. */
+function geoScript() {
+  const TZ = [
+    ['^Africa/Lagos$', 'Nigeria'], ['^Africa/Nairobi$', 'Kenya'], ['^Africa/Accra$', 'Ghana'], ['^Africa/Johannesburg$', 'South Africa'],
+    ['^America/(Sao_Paulo|Bahia|Fortaleza|Recife|Belem|Manaus|Maceio|Cuiaba|Campo_Grande|Araguaina|Porto_Velho|Boa_Vista|Rio_Branco|Santarem|Noronha)$', 'Brazil'],
+    ['^Asia/Manila$', 'the Philippines'], ['^Asia/(Jakarta|Pontianak|Makassar|Jayapura)$', 'Indonesia'],
+  ];
+  return `(function(){try{
+var T=${JSON.stringify(TZ)},tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'',c=null;
+for(var i=0;i<T.length;i++)if(new RegExp(T[i][0]).test(tz)){c=T[i][1];break;}
+if(!c)return;
+var C=c.charAt(0).toUpperCase()+c.slice(1);
+var run=function(){var n=document.querySelectorAll('[data-geo]');for(var j=0;j<n.length;j++){var t=c+' and the Global South';if(n[j].textContent!==t)n[j].textContent=t;}
+if(document.title.indexOf('Nigeria, Africa & the Global South')>-1)document.title=document.title.replace('Nigeria, Africa & the Global South',C+' & the Global South');};
+run();setTimeout(run,400);setTimeout(run,1500);
+}catch(e){}})();`;
+}
+
 function marketBanner() {
   return `(function(){try{
 var M=${JSON.stringify(markets.bannerConfig())};
@@ -304,6 +324,7 @@ require('./blog.js').build({
     scripts: pageScripts([comps.Nav], false, false),
   });
   fs.writeFileSync(path.join(OUT, 'assets', 'market-banner.js'), marketBanner());
+  fs.writeFileSync(path.join(OUT, 'assets', 'geo.js'), geoScript());
   // Images for blog posts that we host ourselves : content/blog-images → /blog-images/
   const BI = path.join(__dirname, '..', 'content', 'blog-images');
   if (fs.existsSync(BI)) { fs.mkdirSync(path.join(OUT, 'blog-images'), { recursive: true }); for (const f of fs.readdirSync(BI)) if (/\.(png|jpe?g|webp|gif)$/i.test(f)) fs.copyFileSync(path.join(BI, f), path.join(OUT, 'blog-images', f)); }
