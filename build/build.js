@@ -20,7 +20,7 @@ const GA_ID = process.env.GA_MEASUREMENT_ID || 'G-97WXZ4BH1S';
 const ROUTES = {
   Main: '/', CreatorsCampaigns: '/creators/collaboration-hub/', CreatorsShopLink: '/creators/shoplink/',
   Brands: '/brands/', SMEs: '/smes/', Agencies: '/agencies/', Pricing: '/pricing/', About: '/about/',
-  Storefront: '/example-shop/', ShopLinkBusiness: '/go/shoplink/', Hub: APP_URL, EngagementCalculator: '/tools/engagement-rate-calculator/', RateCalculator: '/tools/influencer-rate-calculator/', Privacy: '/privacy/', Terms: '/terms/',
+  Storefront: '/example-shop/', ShopLinkBusiness: '/go/shoplink/', Hub: APP_URL, EngagementCalculator: '/tools/engagement-rate-calculator/', RateCalculator: '/tools/influencer-rate-calculator/', Privacy: '/privacy/', Terms: '/terms/', Refunds: '/refund-policy/',
 };
 const META = {
   Main: ['Aktivate — Get paid to create | Influencer marketing in Nigeria, Africa & the Global South', 'Land paid brand campaigns and run your own shop from one link. Built for creators in Nigeria, Africa and across the Global South.'],
@@ -38,6 +38,7 @@ const META = {
   EngagementCalculator: ['Free engagement rate calculator for Instagram & TikTok — Aktivate', 'Check any Instagram or TikTok handle and see its engagement rate, average likes and comments, and how it compares to creators the same size. Free, no sign-up.'],
   RateCalculator: ['Influencer rate calculator: what nano & micro creators charge — Aktivate', 'Free influencer rate calculator for creators with 1K–50K followers. See what to charge for a post, Reel, TikTok or Story in naira, shillings, rand, pesos, reais and rupiah.'],
   Terms: ['Terms of Use — Aktivate', 'The terms for using Aktivate: campaigns, ShopLink, Aktivate Reports, fees, payouts and content rights, under Nigerian law.'],
+  Refunds: ['Refund Policy — ShopLink by Aktivate', 'ShopLink refunds: ask within 3 days of delivery for wrong, damaged or faulty items. After 3 days, delivered orders can’t be refunded.'],
   Privacy: ['Privacy Policy — Aktivate', 'How Aktivate collects, uses and protects personal data, in line with the Nigeria Data Protection Act 2023.'],
   ShopLinkBusiness: ['ShopLink for businesses: creators sell, you pay per sale — Aktivate', 'List your products and let creators across Nigeria sell them to their followers. ₦15,000 once, then commission only on real sales.'],
   Storefront: ['Example creator shop — Aktivate', 'See what a creator’s ShopLink storefront looks like.'],
@@ -140,7 +141,7 @@ function load(name) {
 
 const comps = { Nav: load('Nav'), Footer: load('Footer') };
 const markets = require('./markets.js');
-const pages = ['Main', 'CreatorsCampaigns', 'CreatorsShopLink', 'EngagementCalculator', 'RateCalculator', 'Brands', 'SMEs', 'Agencies', 'Pricing', 'About', 'Privacy', 'Terms', 'Storefront', 'ShopLinkBusiness'];
+const pages = ['Main', 'CreatorsCampaigns', 'CreatorsShopLink', 'EngagementCalculator', 'RateCalculator', 'Brands', 'SMEs', 'Agencies', 'Pricing', 'About', 'Privacy', 'Terms', 'Refunds', 'Storefront', 'ShopLinkBusiness'];
 
 function headStyles(list) {
   const seen = new Set(); let out = '';
