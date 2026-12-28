@@ -68,3 +68,6 @@ Seed topics (use as starting points, then go longer-tail):
 - 2026-12-23 · Brazil · businesses · como encontrar influenciadores locais · Como encontrar influenciadores locais para o seu negócio, na sua cidade · como-encontrar-influenciadores-locais.md
 - 2026-12-23 · Philippines · creators · how to earn money on facebook philippines · How to Earn Money on Facebook in the Philippines: What's Really Open to You in 2026 · how-to-earn-money-on-facebook-philippines.md
 - 2026-12-23 · Indonesia · businesses · ugc creator indonesia · UGC Creator untuk UMKM: Cara Dapat Konten Jualan yang Terasa Asli · ugc-creator-indonesia-untuk-umkm.md
+- 2026-12-30 · Brazil · creators · como ganhar dinheiro no instagram · Como ganhar dinheiro no Instagram em 2026: o que realmente paga para criadores brasileiros · como-ganhar-dinheiro-no-instagram.md
+- 2026-12-30 · Philippines · businesses · micro influencers philippines · Micro Influencers in the Philippines: How Small Businesses Can Find and Work With Them · micro-influencers-philippines.md
+- 2026-12-30 · Indonesia · creators · cara jadi content creator · Cara Jadi Content Creator dari Nol: Panduan Realistis buat Pemula di Indonesia · cara-jadi-content-creator-pemula.md
