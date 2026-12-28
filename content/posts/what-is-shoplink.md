@@ -26,7 +26,7 @@ Aktivate has worked with creators since the start. Our network now has more than
 
 ## How ShopLink works for creators
 
-1. **Sign in** at [shop.useaktivate.com](https://shop.useaktivate.com) with your Aktivate account.
+1. **Sign in** at [shop.useaktivate.com](/creators/shoplink/) with your Aktivate account.
 2. **Build your store.** Your profile fills in from Aktivate. Pick products from brands in the catalogue, from fashion and beauty to lifestyle and everyday goods.
 3. **Share your link.** Your store lives at `shop.useaktivate.com/@yourname`. Put it in your Instagram or TikTok bio, your WhatsApp status, your YouTube description.
 4. **Followers buy.** They check out on your store with card, bank transfer or USSD through secure checkout. The brand ships the order.
@@ -62,8 +62,8 @@ Listing costs a one-time **$15 per business**. After that you only pay commissio
 
 ## Get started
 
-**Creators:** [create your ShopLink store](https://shop.useaktivate.com) and start earning from the products you already talk about.
+**Creators:** [create your ShopLink store](/creators/shoplink/) and start earning from the products you already talk about.
 
-**Brands:** [list your products on ShopLink](https://shop.useaktivate.com) and let creators sell for you.
+**Brands:** [list your products on ShopLink](/creators/shoplink/) and let creators sell for you.
 
 *Next week: how ShopLink compares with ShopMy, LTK and other creator platforms.*

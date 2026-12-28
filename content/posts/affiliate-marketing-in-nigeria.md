@@ -51,7 +51,7 @@ There's also the tracking problem. Most programmes send shoppers to another webs
 
 ## ShopLink: affiliate marketing built for Nigeria
 
-We built [ShopLink](https://shop.useaktivate.com) because Aktivate's creators kept running into these problems. Here's how it works:
+We built [ShopLink](/creators/shoplink/) because Aktivate's creators kept running into these problems. Here's how it works:
 
 - **Your own store, not just a link.** You get a storefront at `shop.useaktivate.com/@yourname`, filled with products you choose from Nigerian brands.
 - **Shoppers pay on your store.** Card, transfer or USSD through secure checkout, so every sale is tracked to you at checkout. No lost cookies.
@@ -130,4 +130,4 @@ It depends on what your audience buys. For digital products, Selar is the most w
 
 Most local programmes pay in naira to a Nigerian bank account. On ShopLink, commission goes into your Aktivate wallet 7 days after each purchase, and you withdraw from ₦5,000.
 
-**Ready to start?** [Open your ShopLink store](https://shop.useaktivate.com) and earn commission on the products you already recommend. New to Aktivate? Read [What Is ShopLink?](/blog/what-is-shoplink/) first.
+**Ready to start?** [Open your ShopLink store](/creators/shoplink/) and earn commission on the products you already recommend. New to Aktivate? Read [What Is ShopLink?](/blog/what-is-shoplink/) first.

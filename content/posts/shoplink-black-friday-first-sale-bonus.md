@@ -58,6 +58,6 @@ Your **My store** page shows the same thing at the top, so you always know where
 
 ## Not on ShopLink yet?
 
-It takes a couple of minutes. [Create your free store](https://shop.useaktivate.com/login?signup=1&role=creator), add products from brands in the catalogue, and share your link. Your first sale this week could be worth ₦10,000 extra.
+It takes a couple of minutes. [Create your free store](https://app.useaktivate.com/#/signup/creator), add products from brands in the catalogue, and share your link. Your first sale this week could be worth ₦10,000 extra.
 
-**[Open my ShopLink store →](https://shop.useaktivate.com/login?role=creator)**
+**[Open my ShopLink store →](https://app.useaktivate.com/#/login)**

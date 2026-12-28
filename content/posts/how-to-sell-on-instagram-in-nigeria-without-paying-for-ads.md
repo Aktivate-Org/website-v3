@@ -70,7 +70,7 @@ The fastest free growth on Instagram comes from being seen on other accounts.
 
 This is the biggest shift for small businesses: you don't have to pay creators up front to get them talking about your products.
 
-On [ShopLink](https://shop.useaktivate.com), you list your products once and set the commission you're happy to pay. Creators who fit your brand add your products to their own ShopLink store and share them with their followers. When someone buys, you get paid, the creator gets their commission, and you can see exactly which creator brought each order.
+On [ShopLink](/creators/shoplink/), you list your products once and set the commission you're happy to pay. Creators who fit your brand add your products to their own ShopLink store and share them with their followers. When someone buys, you get paid, the creator gets their commission, and you can see exactly which creator brought each order.
 
 It works especially well for products that look good on camera, like fashion, beauty, food, gadgets and home items, and it means your marketing cost is tied directly to sales.
 

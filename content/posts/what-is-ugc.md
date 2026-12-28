@@ -83,6 +83,6 @@ UGC works because it feels real, so keep it real. Don't fake results, don't clai
 
 ## Want to earn from the products you already talk about?
 
-If you're making content about products anyway, you can also earn when your followers buy them. On [ShopLink](https://shop.useaktivate.com), creators add products from brands to their own store, share it, and earn a commission on every sale.
+If you're making content about products anyway, you can also earn when your followers buy them. On [ShopLink](/creators/shoplink/), creators add products from brands to their own store, share it, and earn a commission on every sale.
 
 UGC is one of the easiest ways for small creators to start earning, and one of the most effective ways for brands to get content that sells. Start small, keep it honest, and build from what works.

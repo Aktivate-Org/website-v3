@@ -68,7 +68,7 @@ If you can't see which creator sent which guest, you'll keep paying for content 
 - Ask your front desk or reservations team to note **"how did you hear about us?"** on every booking.
 - Count redemptions per creator every week, and keep working with the ones who deliver.
 
-This is also what [ShopLink](https://shop.useaktivate.com) is built for. You can list **bookings, day passes, event tickets and gift cards** alongside physical products. Creators add them to their own ShopLink store and share them with their followers. Guests pay up front, you see exactly which creator brought each booking, and you only pay commission when a booking happens.
+This is also what [ShopLink](/creators/shoplink/) is built for. You can list **bookings, day passes, event tickets and gift cards** alongside physical products. Creators add them to their own ShopLink store and share them with their followers. Guests pay up front, you see exactly which creator brought each booking, and you only pay commission when a booking happens.
 
 ## 5. Follow the rules
 
@@ -88,6 +88,6 @@ A simple plan:
 
 ## Where to find the right creators
 
-On the [Aktivate Collaboration Hub](https://app.useaktivate.com), you can post a campaign for your restaurant, lounge or hotel and have verified Nigerian creators apply, with their audience and engagement right on their profile. And on [ShopLink](https://shop.useaktivate.com), creators can sell your bookings, passes and gift cards from their own stores, on commission.
+On the [Aktivate Collaboration Hub](https://app.useaktivate.com), you can post a campaign for your restaurant, lounge or hotel and have verified Nigerian creators apply, with their audience and engagement right on their profile. And on [ShopLink](/creators/shoplink/), creators can sell your bookings, passes and gift cards from their own stores, on commission.
 
 Fill the tables first. Pay for the content that actually brings people in.

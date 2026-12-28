@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 
 const FACTS_CHECKED = 'November 2026';
-const SHOP = 'https://shop.useaktivate.com';
+const SHOP = 'https://app.useaktivate.com/#/signup/creator'; // ShopLink stores open from the creator's Aktivate account
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const strip = (s) => String(s).replace(/<[^>]+>/g, '');
@@ -274,7 +274,7 @@ ${crumbs([['Home', '/'], ['Alternatives', '/alternatives/'], [p.short]])}
 
 <section class="cp-sec cp-split">
 <div class="cp-steps"><h2>Start earning in three steps</h2><ol>
-<li><span><b>Open your store.</b> Sign in at shop.useaktivate.com with your Aktivate account. It’s free.</span></li>
+<li><span><b>Open your store.</b> Sign up on Aktivate at app.useaktivate.com and verify your Instagram or TikTok. Your store is at shop.useaktivate.com/@yourhandle. It’s free.</span></li>
 <li><span><b>Add products you love.</b> Pick from African brands and see your commission on each one before you add it.</span></li>
 <li><span><b>Share one link.</b> Put shop.useaktivate.com/@yourname in your bio. Commission lands 7 days after each sale.</span></li>
 </ol></div>

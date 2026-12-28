@@ -58,7 +58,7 @@ You don't need one perfect post. You need the same guide in a few formats:
 
 A gift guide with no links leaves your followers to go and search for each product themselves, and many won't bother. Make it one tap from "I like that" to "bought".
 
-On [ShopLink](https://shop.useaktivate.com), you can add products from brands to your own store and put that one link in your bio. Every product in your gift guide sits in one place, your followers can buy straight from your store, and you earn a commission on every sale. There's no stock to hold and no deliveries to handle: the brand ships the order.
+On [ShopLink](/creators/shoplink/), you can add products from brands to your own store and put that one link in your bio. Every product in your gift guide sits in one place, your followers can buy straight from your store, and you earn a commission on every sale. There's no stock to hold and no deliveries to handle: the brand ships the order.
 
 Tip: name your guide in your store and in your captions the same way ("Gifts under ₦25k") so people know exactly where to tap.
 

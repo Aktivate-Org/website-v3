@@ -96,7 +96,7 @@ Note these, but don't let them hide a campaign that clearly didn't work.
 
 The cleanest way to know your ROI is to pay creators only when they deliver.
 
-On [ShopLink](https://shop.useaktivate.com), you list your products and set a commission. Creators add them to their own stores and share them with their followers. Every order shows which creator brought it, what was sold and what you paid in commission, so your cost per sale is fixed by you and your ROI is visible from the first order.
+On [ShopLink](/creators/shoplink/), you list your products and set a commission. Creators add them to their own stores and share them with their followers. Every order shows which creator brought it, what was sold and what you paid in commission, so your cost per sale is fixed by you and your ROI is visible from the first order.
 
 For fee-based campaigns with a specific brief, you can run them on the [Aktivate Collaboration Hub](https://app.useaktivate.com) and still use unique links and codes for each creator.
 

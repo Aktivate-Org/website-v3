@@ -82,7 +82,7 @@ For most growing African brands, the strongest approach is a **mix**: a handful 
 
 Paying dozens of nano creators a fee each can get expensive, and it's hard to know who actually drove sales. Commission solves both problems.
 
-On [ShopLink](https://shop.useaktivate.com), creators of any size add your products to their own store and share them with their followers. You pay commission only when someone buys, and every order shows which creator brought it. After a few weeks, you know exactly which creators sell for you, and can invest more in them.
+On [ShopLink](/creators/shoplink/), creators of any size add your products to their own store and share them with their followers. You pay commission only when someone buys, and every order shows which creator brought it. After a few weeks, you know exactly which creators sell for you, and can invest more in them.
 
 If you'd rather run a paid campaign with a defined brief, you can post it on the [Aktivate Collaboration Hub](https://app.useaktivate.com) and have verified creators apply.
 

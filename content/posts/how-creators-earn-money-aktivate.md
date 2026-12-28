@@ -36,7 +36,7 @@ You don't need a huge following. Brands come to Aktivate looking for **nano crea
 
 **How it works:**
 
-1. **Sign in** at [shop.useaktivate.com](https://shop.useaktivate.com) with your Aktivate account.
+1. **Sign in** at [shop.useaktivate.com](/creators/shoplink/) with your Aktivate account.
 2. **Pick products** from the catalogue. Each one shows what you earn per sale, from 5% up to 50% of the price, or a fixed amount.
 3. **Share your store link** in your bio, stories, WhatsApp status and videos.
 4. **Followers buy** on your store with card, transfer or USSD. The brand delivers.
@@ -51,7 +51,7 @@ You don't need a huge following. Brands come to Aktivate looking for **nano crea
 | How you earn | A fee for each campaign | Commission on each sale |
 | What you do | Create the content the brand asks for | Recommend products you like, in your own way |
 | When you earn | Once per campaign | Every time someone buys, for as long as the product is in your store |
-| Where to start | [useaktivate.com](https://useaktivate.com) | [shop.useaktivate.com](https://shop.useaktivate.com) |
+| Where to start | [useaktivate.com](https://useaktivate.com) | [shop.useaktivate.com](/creators/shoplink/) |
 
 ## Why use both
 
@@ -69,6 +69,6 @@ Over time, your ShopLink store becomes income that doesn't depend on landing the
 
 ## Start earning
 
-[Join Aktivate](https://useaktivate.com) to apply for paid campaigns, then [open your ShopLink store](https://shop.useaktivate.com) to start earning on sales.
+[Join Aktivate](https://useaktivate.com) to apply for paid campaigns, then [open your ShopLink store](/creators/shoplink/) to start earning on sales.
 
 Want to know more about ShopLink first? Read [What Is ShopLink?](https://blog.useaktivate.com/what-is-shoplink) and [ShopLink vs ShopMy vs LTK](https://blog.useaktivate.com/shoplink-vs-shopmy-vs-ltk).

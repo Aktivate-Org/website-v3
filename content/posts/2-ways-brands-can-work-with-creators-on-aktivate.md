@@ -35,7 +35,7 @@ The [Collaboration Hub](https://app.useaktivate.com) is where you post a campaig
 
 ## Way 2: Let creators sell for you on ShopLink
 
-[ShopLink](https://shop.useaktivate.com) is a creator storefront built for Africa. Instead of paying creators for posts, you pay them a commission when they sell.
+[ShopLink](/creators/shoplink/) is a creator storefront built for Africa. Instead of paying creators for posts, you pay them a commission when they sell.
 
 **How it works**
 
@@ -83,6 +83,6 @@ The two work best together:
 ## Get started
 
 - **Run a paid campaign:** [post it on the Collaboration Hub](https://app.useaktivate.com)
-- **Let creators sell for you:** [list your products on ShopLink](https://shop.useaktivate.com)
+- **Let creators sell for you:** [list your products on ShopLink](/creators/shoplink/)
 
 Creators are already talking about products like yours. Aktivate makes it easy to get them talking about yours, and to know what it's worth.

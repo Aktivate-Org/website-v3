@@ -66,7 +66,7 @@ Black Friday isn't one day. Plan for the whole week:
 
 Flat fees for every creator add up quickly, and not every post will sell. Paying commission ties your cost directly to sales.
 
-- [ ] **Consider commission for some or all creators.** On [ShopLink](https://shop.useaktivate.com), you list your products and set your commission. Creators add them to their own store and share them, you pay only when someone buys, and every order shows which creator brought it.
+- [ ] **Consider commission for some or all creators.** On [ShopLink](/creators/shoplink/), you list your products and set your commission. Creators add them to their own store and share them, you pay only when someone buys, and every order shows which creator brought it.
 - [ ] **Use fees for content you need on a specific date**, and post the campaign on the [Aktivate Collaboration Hub](https://app.useaktivate.com) so verified creators can apply.
 
 ## 7. During the weekend

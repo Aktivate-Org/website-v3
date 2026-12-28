@@ -74,7 +74,7 @@ For most growing brands, **several smaller creators beat one big name**. You rea
 
 Flat fees mean you pay whether the post sells anything or not. If you sell products online, there's another way.
 
-On [ShopLink](https://shop.useaktivate.com), you list your products and set the commission you're happy to pay, anywhere from 5% to 50% of the price. Creators who fit your brand add your products to their own ShopLink store and share it with their followers. You pay commission only when someone buys, and every order shows which creator brought it. In Nigeria, there's a one-time ₦15,000 activation fee per business, and after that you only pay on sales.
+On [ShopLink](/creators/shoplink/), you list your products and set the commission you're happy to pay, anywhere from 5% to 50% of the price. Creators who fit your brand add your products to their own ShopLink store and share it with their followers. You pay commission only when someone buys, and every order shows which creator brought it. In Nigeria, there's a one-time ₦15,000 activation fee per business, and after that you only pay on sales.
 
 If you want content on a specific date or with a specific brief, you can post a paid campaign on the [Aktivate Collaboration Hub](https://app.useaktivate.com) and have verified Nigerian creators apply with their rates.
 

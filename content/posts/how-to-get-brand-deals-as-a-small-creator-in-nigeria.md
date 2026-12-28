@@ -93,7 +93,7 @@ If a brand can't pay much yet, you can still say yes on your terms: a smaller pa
 
 ## 8. Earn from brands before the deals come
 
-You don't have to wait for a brand to message you to start earning from them. On [ShopLink](https://shop.useaktivate.com), you can add products from brands to your own store, share it with your followers, and earn a commission on every sale.
+You don't have to wait for a brand to message you to start earning from them. On [ShopLink](/creators/shoplink/), you can add products from brands to your own store, share it with your followers, and earn a commission on every sale.
 
 It's also the best proof you can show a brand. "I sold 30 of your serums last month from my store" is a much stronger pitch than any follower count.
 

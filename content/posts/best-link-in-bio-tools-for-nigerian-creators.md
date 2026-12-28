@@ -72,7 +72,7 @@ A creator storefront built for Africa, where you add products from brands to you
 - **Watch for:** it's for selling brands' products on commission, so pair it with a tool like Selar if you also sell your own courses or ebooks
 - **Cost:** free for creators
 
-[Set up your ShopLink store](https://shop.useaktivate.com/login?signup=1&role=creator) in a few minutes.
+[Set up your ShopLink store](https://app.useaktivate.com/#/signup/creator) in a few minutes.
 
 ## Quick comparison
 

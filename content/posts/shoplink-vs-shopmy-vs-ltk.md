@@ -11,7 +11,7 @@ read_time: 5
 
 If you follow creator economy news, you've heard of **ShopMy** and **LTK** (formerly rewardStyle, short for LIKEtoKNOW.it). Both let creators earn commission when followers shop their recommendations, and both have paid out huge sums to creators in the US and Europe.
 
-So why not just use them in Lagos, Nairobi or Accra? Because the details that matter most (where the products come from, how shoppers pay, and how creators get paid) were designed for a different market. This post compares them with [ShopLink](https://shop.useaktivate.com), the creator storefront we built at Aktivate for African creators and brands.
+So why not just use them in Lagos, Nairobi or Accra? Because the details that matter most (where the products come from, how shoppers pay, and how creators get paid) were designed for a different market. This post compares them with [ShopLink](/creators/shoplink/), the creator storefront we built at Aktivate for African creators and brands.
 
 ## The quick comparison
 
@@ -73,9 +73,9 @@ ShopMy and LTK aren't the only options. Here's how ShopLink fits next to the oth
 
 If you're a creator in the US with an audience that shops at Nordstrom and Sephora, ShopMy and LTK are strong choices. If your audience is in Nigeria or elsewhere in Africa, you need products they can buy, a checkout they can use and payouts you can actually receive. That's what ShopLink was built for.
 
-**Creators:** [start your ShopLink store](https://shop.useaktivate.com).
+**Creators:** [start your ShopLink store](/creators/shoplink/).
 
-**Brands:** [list your products](https://shop.useaktivate.com) and let creators sell for you.
+**Brands:** [list your products](/creators/shoplink/) and let creators sell for you.
 
 New to ShopLink? Read [What Is ShopLink?](https://blog.useaktivate.com/what-is-shoplink) first.
 

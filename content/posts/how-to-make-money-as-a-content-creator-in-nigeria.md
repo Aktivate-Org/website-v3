@@ -31,7 +31,7 @@ This is what most people mean by "influencer marketing." A brand pays you to cre
 
 Instead of a fee per post, you earn a percentage of every sale you drive. It pays less upfront but keeps paying for as long as people buy.
 
-The problem in Nigeria has been that most affiliate programmes send shoppers to foreign stores that don't deliver here, and pay through PayPal or Stripe. [ShopLink](https://shop.useaktivate.com) fixes that: you build a store of products from Nigerian brands, share one link, and get paid to your local bank account about 7 days after each sale. Brands set commissions from 5% to 50%.
+The problem in Nigeria has been that most affiliate programmes send shoppers to foreign stores that don't deliver here, and pay through PayPal or Stripe. [ShopLink](/creators/shoplink/) fixes that: you build a store of products from Nigerian brands, share one link, and get paid to your local bank account about 7 days after each sale. Brands set commissions from 5% to 50%.
 
 Read more in [What Is ShopLink?](https://blog.useaktivate.com/what-is-shoplink)
 
@@ -78,4 +78,4 @@ Most full-time creators combine two or three of these. A common mix is **paid ca
 
 ## Start today
 
-[Join Aktivate](https://useaktivate.com) to apply for paid brand campaigns, and [open your ShopLink store](https://shop.useaktivate.com) to start earning commission from the products you already recommend. More than 51,400 creators across Nigeria, Kenya, Ghana and South Africa already have.
+[Join Aktivate](https://useaktivate.com) to apply for paid brand campaigns, and [open your ShopLink store](/creators/shoplink/) to start earning commission from the products you already recommend. More than 51,400 creators across Nigeria, Kenya, Ghana and South Africa already have.

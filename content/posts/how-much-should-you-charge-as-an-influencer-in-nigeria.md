@@ -96,7 +96,7 @@ Small Nigerian businesses often have tight budgets. You don't have to say no, bu
 - **Mix product and fee:** a lower fee plus the product
 - **Take commission:** earn a percentage of every sale you drive
 
-That last option can pay more than a flat fee if your audience buys. On [ShopLink](https://shop.useaktivate.com), you add products from brands to your own store and earn a commission on every sale, typically 5% to 50% of the price depending on the brand. Strong sales numbers also give you the proof to charge higher flat fees later.
+That last option can pay more than a flat fee if your audience buys. On [ShopLink](/creators/shoplink/), you add products from brands to your own store and earn a commission on every sale, typically 5% to 50% of the price depending on the brand. Strong sales numbers also give you the proof to charge higher flat fees later.
 
 ## Common pricing mistakes
 
