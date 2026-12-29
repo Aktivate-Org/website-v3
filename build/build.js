@@ -347,6 +347,13 @@ require('./blog.js').build({
     footer: chrome.renderInst('Footer', {}, 'mk/Footer#0'),
     scripts: pageScripts([comps.Nav], false, false),
   }));
+  sitemap.push(...require('./reports.js').build({
+    OUT, SITE_URL, shell,
+    styles: headStyles([comps.Nav.helmet, comps.Footer.helmet]),
+    nav: chrome.renderInst('Nav', { open: 'none' }, 'rp/Nav#0'),
+    footer: chrome.renderInst('Footer', {}, 'rp/Footer#0'),
+    scripts: pageScripts([comps.Nav], false, false),
+  }));
   require('./notfound.js').build({
     OUT, SITE_URL, shell,
     styles: headStyles([comps.Nav.helmet, comps.Footer.helmet]),

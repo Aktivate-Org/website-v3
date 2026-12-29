@@ -20,6 +20,12 @@ Static site for useaktivate.com, built from the page designs in `src/pages`.
 - Test with other data: `BLOG_FIXTURE=path/to/posts.json npm run build` (same shape as the objects `parsePost` in `build/blog.js` returns).
 - The old blog.useaktivate.com address is served by the `aktivate-blog-redirect` service in `render.yaml`, which redirects every old post URL to `/blog/<slug>/`.
 
+## Reports (useaktivate.com/reports/…)
+
+- `build/reports.js` builds the download page. The form posts to the Hub, which stores the person and returns a personal link to the PDF.
+- The PDF and the sign-ups live in the Hub repo (`content/reports/`, admin → Report downloads). Release the Hub first, then this site.
+- To test against a local Hub: `HUB_URL=http://localhost:4000 npm run build`.
+
 ## Analytics
 
 - Google Analytics 4 (`G-97WXZ4BH1S`, the same property as shop.useaktivate.com) is loaded directly on every page, after the Consent Mode defaults, so it is measured even if the GTM container has no GA4 tag. Override with `GA_MEASUREMENT_ID` at build time.
