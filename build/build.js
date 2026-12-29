@@ -187,8 +187,9 @@ for (const name of pages) {
 function pageScripts(ship, erPopup, marketNudge = true) {
   return `
 <script src="/assets/currency.js"></script>
-<script src="/assets/consent.js" defer></script>
-<script src="/assets/track.js" defer></script>` + (marketNudge ? `
+<script src="/assets/pixels.js?v=1" defer></script>
+<script src="/assets/consent.js?v=2" defer></script>
+<script src="/assets/track.js?v=2" defer></script>` + (marketNudge ? `
 <script src="/assets/market-banner.js" defer></script>
 <script src="/assets/geo.js" defer></script>` : '') + (erPopup ? `
 <script src="/assets/report-popup.js" defer></script>
@@ -218,9 +219,9 @@ document.addEventListener('click',function(e){
   if(hub||shop){
     var login=/\blog ?in\b|sign ?in|entrar|masuk|connexion/i.test(txt)&&!/sign ?up|get started|start|join|create|cadastr|daftar/i.test(txt);
     var type=/role=brand|business|brand/i.test(h+' '+txt)||brandish?'business':'creator';
-    t(login?'login_click':'sign_up_click',{destination:hub?'hub':'shoplink',account_type:type,cta:txt});return;
+    t(login?'login_click':'sign_up_click',{destination:hub?'hub':'shoplink',account_type:type,cta:txt});if(!login&&window.aktAd)aktAd('signup',type);return;
   }
-  if(/^mailto:(sales|hello|partners)@/i.test(h)||/wa\.me\/(15088175091|2348072834406)/.test(h))t('generate_lead',{channel:/^mailto/i.test(h)?'email':'whatsapp',cta:txt});
+  if(/^mailto:(sales|hello|partners)@/i.test(h)||/wa\.me\/(15088175091|2348072834406)/.test(h)){t('generate_lead',{channel:/^mailto/i.test(h)?'email':'whatsapp',cta:txt});if(window.aktAd)aktAd('contact','business');}
 },true);
 if(/^\/([a-z]{2}\/)?tools\//.test(path)){
   var used=false,once=function(){if(used)return;used=true;t('calculator_used',{tool:path.replace(/\/$/,'').split('/').pop()});};
@@ -322,6 +323,7 @@ fs.copyFileSync(require.resolve('morphdom/dist/morphdom-umd.min.js'), path.join(
 fs.copyFileSync(path.join(__dirname, 'dc-lite.js'), path.join(OUT, 'assets/dc-lite.js'));
 fs.copyFileSync(path.join(__dirname, 'currency.js'), path.join(OUT, 'assets/currency.js'));
 fs.copyFileSync(path.join(__dirname, 'consent.js'), path.join(OUT, 'assets/consent.js'));
+fs.copyFileSync(path.join(__dirname, 'pixels.js'), path.join(OUT, 'assets/pixels.js'));
 fs.copyFileSync(path.join(__dirname, 'report-popup.js'), path.join(OUT, 'assets/report-popup.js'));
 fs.copyFileSync(path.join(__dirname, 'er-popup.js'), path.join(OUT, 'assets/er-popup.js'));
 

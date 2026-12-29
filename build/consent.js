@@ -2,18 +2,28 @@
    Defaults (set inline in <head>, before GTM) deny analytics and ads storage.
    This file shows the banner, saves the choice to localStorage ('akt-consent')
    and sends gtag('consent','update') plus a dataLayer event 'cookie_consent_update'.
-   Any link to #cookie-settings reopens the banner. */
+   Any link to #cookie-settings reopens the banner.
+   The choice is also kept in an 'akt-consent' cookie for every useaktivate.com address, so the Hub
+   (app.useaktivate.com, public/js/pixels.js) follows it, and a choice made there counts here. The newest wins. */
 (function () {
   var KEY = 'akt-consent', MAX_AGE = 365 * 24 * 3600 * 1000;
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
 
+  function valid(s) { try { var c = JSON.parse(s); return c && c.v === 1 && Date.now() - c.ts < MAX_AGE ? c : null; } catch (e) { return null; } }
+  function readCookie() {
+    var m = document.cookie.match(/(?:^|; )akt-consent=([^;]*)/);
+    try { return m ? valid(decodeURIComponent(m[1])) : null; } catch (e) { return null; }
+  }
+  function readLocal() { try { return valid(localStorage.getItem(KEY)); } catch (e) { return null; } }
   function read() {
-    try {
-      var c = JSON.parse(localStorage.getItem(KEY));
-      if (c && c.v === 1 && Date.now() - c.ts < MAX_AGE) return c;
-    } catch (e) {}
-    return null;
+    var a = readCookie(), b = readLocal();
+    return a && b ? (a.ts >= b.ts ? a : b) : a || b;
+  }
+  function store(c) {
+    var s = JSON.stringify(c), ours = /(^|\.)useaktivate\.com$/.test(location.hostname);
+    try { localStorage.setItem(KEY, s); } catch (e) {}
+    document.cookie = KEY + '=' + encodeURIComponent(s) + '; path=/; max-age=' + MAX_AGE / 1000 + '; SameSite=Lax' + (ours ? '; domain=.useaktivate.com; Secure' : '');
   }
   function apply(c, isNew) {
     gtag('consent', 'update', {
@@ -23,10 +33,11 @@
       ad_personalization: c.marketing ? 'granted' : 'denied'
     });
     window.dataLayer.push({ event: 'cookie_consent_update', consent_analytics: !!c.analytics, consent_marketing: !!c.marketing, consent_new: !!isNew });
+    if (window.aktPixels) window.aktPixels(c.marketing);
   }
   function save(analytics, marketing) {
     var c = { v: 1, analytics: analytics, marketing: marketing, ts: Date.now() };
-    try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {}
+    store(c);
     apply(c, true);
     close();
   }
@@ -69,7 +80,7 @@
       '<div class="o">' +
       '<label><input type="checkbox" checked disabled><span><b>Essential</b>Sign-in, checkout and your currency choice. Always on.</span></label>' +
       '<label><input type="checkbox" id="akt-cc-a"' + (c.analytics ? ' checked' : '') + '><span><b>Analytics</b>Google Analytics, so we can see which pages help people.</span></label>' +
-      '<label><input type="checkbox" id="akt-cc-m"' + (c.marketing ? ' checked' : '') + '><span><b>Marketing</b>Ad measurement, such as the Meta Pixel.</span></label>' +
+      '<label><input type="checkbox" id="akt-cc-m"' + (c.marketing ? ' checked' : '') + '><span><b>Marketing</b>Meta and TikTok pixels, so we can see which ads bring people here.</span></label>' +
       '</div>' +
       '<div class="b">' +
       '<button type="button" class="p" data-a="all">Accept all</button>' +
@@ -99,6 +110,12 @@
   });
   window.aktCookieSettings = function () { open(true); };
 
-  function init() { if (!read()) open(false); }
+  function init() {
+    var c = read();
+    if (!c) return open(false);
+    var a = readCookie(), b = readLocal();
+    if (!a || !b || a.ts !== b.ts) { store(c); apply(c, false); } // made on the other site, or before the cookie existed
+    else if (window.aktPixels) window.aktPixels(c.marketing);
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
