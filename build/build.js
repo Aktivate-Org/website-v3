@@ -187,7 +187,7 @@ for (const name of pages) {
 function pageScripts(ship, erPopup, marketNudge = true) {
   return `
 <script src="/assets/currency.js"></script>
-<script src="/assets/pixels.js?v=1" defer></script>
+<script src="/assets/pixels.js?v=2" defer></script>
 <script src="/assets/consent.js?v=2" defer></script>
 <script src="/assets/track.js?v=2" defer></script>` + (marketNudge ? `
 <script src="/assets/market-banner.js" defer></script>

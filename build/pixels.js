@@ -5,7 +5,7 @@
    business contacting sales (Contact). Real sign-ups (CompleteRegistration) are sent by the Hub. No personal details. */
 (function () {
   var META = '1477793926533092';  // dataset "Collaboration Hub" in Meta Events Manager
-  var TIKTOK = '';                // pixel code from TikTok Events Manager; empty = TikTok stays off
+  var TIKTOK = 'DCQ3VMJC77U8PGS3DNG0'; // pixel "Collaboration Hub" in TikTok Events Manager; empty = TikTok stays off
   if (window.AKT_PIXELS) { META = window.AKT_PIXELS.meta || ''; TIKTOK = window.AKT_PIXELS.tiktok || ''; } // tests
   var on = false, loaded = false;
   var local = /^(localhost|127\.)/.test(location.hostname) && !window.AKT_PIXELS;
