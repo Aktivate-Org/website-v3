@@ -6,6 +6,7 @@
   var KEY = 'akt-er-popup', URL = '/tools/engagement-rate-calculator/', DELAY = 6000;
   var path = location.pathname;
   if (/^\/(tools|privacy|terms)\//.test(path) || path.indexOf('/example-shop') === 0) return;
+  if (window.aktReportPopup) return; // the report pop-up (report-popup.js) has this visit
   function get() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} }
   var st = get();

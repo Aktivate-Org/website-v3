@@ -191,6 +191,7 @@ function pageScripts(ship, erPopup, marketNudge = true) {
 <script src="/assets/track.js" defer></script>` + (marketNudge ? `
 <script src="/assets/market-banner.js" defer></script>
 <script src="/assets/geo.js" defer></script>` : '') + (erPopup ? `
+<script src="/assets/report-popup.js" defer></script>
 <script src="/assets/er-popup.js" defer></script>` : '') + (ship.length ? `
 <script src="/assets/morphdom.min.js"></script>
 <script src="/assets/dc-lite.js"></script>
@@ -321,6 +322,7 @@ fs.copyFileSync(require.resolve('morphdom/dist/morphdom-umd.min.js'), path.join(
 fs.copyFileSync(path.join(__dirname, 'dc-lite.js'), path.join(OUT, 'assets/dc-lite.js'));
 fs.copyFileSync(path.join(__dirname, 'currency.js'), path.join(OUT, 'assets/currency.js'));
 fs.copyFileSync(path.join(__dirname, 'consent.js'), path.join(OUT, 'assets/consent.js'));
+fs.copyFileSync(path.join(__dirname, 'report-popup.js'), path.join(OUT, 'assets/report-popup.js'));
 fs.copyFileSync(path.join(__dirname, 'er-popup.js'), path.join(OUT, 'assets/er-popup.js'));
 
 /* blog: posts are Markdown files in content/posts/ (see build/blog.js) */
