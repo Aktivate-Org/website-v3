@@ -38,7 +38,8 @@ const CSS = `<style>
 .rp-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .rp-s{padding:clamp(56px,7vw,104px) 0}
 .rp-s>div>h2,.rp-end h2{font-weight:800;font-size:clamp(36px,5vw,66px);line-height:.96;letter-spacing:-.045em;max-width:820px}
-.rp-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px}
+.rp-3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:40px}
+@media(min-width:861px) and (max-width:1100px){.rp-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .rp-3 article{padding:30px 24px 38px;display:flex;flex-direction:column}
 .rp-3 b{font-weight:800;font-size:150px;line-height:.8;letter-spacing:-.06em}.rp-3 h3{font-weight:800;font-size:24px;line-height:1.08;letter-spacing:-.025em;margin-top:26px}
 .rp-3 p{margin-top:12px;font-size:17px;line-height:1.5}
@@ -56,7 +57,7 @@ function body({ nav, footer }) {
 <main>
 <section class="rp-hero"><div class="rp-w rp-g">
 <div><h1>Africa Creator Economy <span>2027</span></h1>
-<p class="rp-lead">Three predictions for the year ahead: who will pay African creators, where the selling will happen, and why a typical fee may not rise. Free, 13 pages.</p>
+<p class="rp-lead">Four predictions for the year ahead: who will pay African creators, where the selling will happen, why a typical fee may not rise, and how apps will use UGC to win users. Free, 15 pages.</p>
 <div class="rp-pages" aria-hidden="true"><img src="/assets/reports/africa-2027-06.webp" alt="" width="794" height="1123"><img src="/assets/reports/africa-2027-04.webp" alt="" width="794" height="1123"><img src="/assets/reports/africa-2027-01.webp" alt="" width="794" height="1123"></div></div>
 <div class="rp-card" id="get" tabindex="-1">
 <form novalidate method="post">
@@ -80,6 +81,7 @@ function body({ nav, footer }) {
 <article style="background:#5331E8;color:#fff"><b style="color:#FFD23F">1</b><h3>Brand deals and selling pull further ahead of ad revenue</h3><p>YouTube doubles its entry bar for new ad earners on 1 February. We look at where the money comes from instead.</p></article>
 <article style="background:#00C4BC"><b>2</b><h3>TikTok Shop opens in South Africa first</h3><p>Why we pick it over Kenya, and how to sell from a video until then.</p></article>
 <article style="background:#FFD23F"><b>3</b><h3>More creators get hired, but the typical fee stays flat</h3><p>Why repeat work is the way to a raise, and what brands should do about it.</p></article>
+<article style="background:#9EB3FF"><b>4</b><h3>UGC at scale becomes how African apps win users</h3><p>Why apps test dozens of creator-made videos, and how to tell if they bring users or just views.</p></article>
 </div></div></section>
 
 <section class="rp-s" style="background:#ECEBF2"><div class="rp-w"><h2>Also inside</h2>
@@ -115,8 +117,8 @@ function build({ OUT, SITE_URL, shell, styles, scripts, nav, footer }) {
   fs.mkdirSync(out, { recursive: true });
   for (const x of fs.readdirSync(src)) fs.copyFileSync(path.join(src, x), path.join(out, x));
   const title = 'Africa Creator Economy 2027: free report — Aktivate';
-  const desc = 'Three predictions for African creators and brands in 2027: brand deals over ads, TikTok Shop in Africa, and creator pay. Free PDF.';
-  const doc = shell({ title, desc, url, styles, scripts, ogImage: `${SITE_URL}/assets/reports/africa-2027-og.png`, extraHead: CSS, body: body({ nav, footer }) });
+  const desc = 'Four predictions for African creators and brands in 2027: brand deals over ads, TikTok Shop in Africa, creator pay and UGC at scale. Free PDF.';
+  const doc = shell({ title, desc, url, styles, scripts, ogImage: `${SITE_URL}/assets/reports/africa-2027-og-4.png`, extraHead: CSS, body: body({ nav, footer }) });
   const dir = path.join(OUT, 'reports', SLUG);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), doc);

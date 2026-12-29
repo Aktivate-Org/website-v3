@@ -35,7 +35,7 @@
     var el = document.createElement('aside');
     el.id = 'akt-rp'; el.setAttribute('aria-label', 'Free report');
     el.innerHTML = '<button type="button" class="x" aria-label="Close">&#x2715;</button><a href="' + URL + '"><h2>Africa Creator Economy <span>2027</span></h2>' +
-      '<p>Three predictions and a 90-day plan for brands, agencies and creators.</p><img src="/assets/reports/africa-2027-01.webp" alt="" width="794" height="1123"><span class="cta">Get the free report</span></a>';
+      '<p>Four predictions and a 90-day plan for brands, agencies and creators.</p><img src="/assets/reports/africa-2027-01.webp" alt="" width="794" height="1123"><span class="cta">Get the free report</span></a>';
     function close() { set({ until: Date.now() + 7 * 864e5 }); ev('report_popup_close'); el.classList.remove('in'); setTimeout(function () { el.remove(); }, 350); document.removeEventListener('keydown', k); }
     function k(e) { if (e.key === 'Escape') close(); }
     el.querySelector('.x').addEventListener('click', close);
