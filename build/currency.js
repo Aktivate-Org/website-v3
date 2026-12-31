@@ -6,6 +6,8 @@
     GHS: { sym: 'GH₵', rate: 11.62, listing: 175, shoplink: 175, reports: 300, round: 1 },
     KES: { sym: 'KSh ', rate: 130, listing: 1950, shoplink: 1950, reports: 3350, round: 10 }
   };
+  // the campaign fee is $25 from 4 Jan 2027, 00:00 in Lagos (ShopLink's fee stays the same); see build/campaign-price.js
+  if (Date.now() >= Date.parse('2027-01-04T00:00:00+01:00')) { FX.USD.listing = 25; FX.NGN.listing = 34000; FX.GHS.listing = 290; FX.KES.listing = 3250; }
   window.AKT_FX = FX;
   function current() {
     var c = null;
