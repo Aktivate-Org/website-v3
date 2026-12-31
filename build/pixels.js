@@ -2,7 +2,8 @@
    (build/consent.js calls aktPixels(true) then, and on later visits). Same Meta dataset and TikTok pixel as the Hub
    (collab-hub: public/js/pixels.js), so a visit that starts here and signs up there is one journey.
    build/build.js calls aktAd() for: a click on a sign-up link (Meta custom event SignUpClick, TikTok ClickButton) and a
-   business contacting sales (Contact). Real sign-ups (CompleteRegistration) are sent by the Hub. No personal details. */
+   business contacting sales (Contact). build/reports.js calls it when someone gets a report (Meta Lead, TikTok
+   SubmitForm, content_category 'report'). Real sign-ups (CompleteRegistration) are sent by the Hub. No personal details. */
 (function () {
   var META = '1477793926533092';  // dataset "Collaboration Hub" in Meta Events Manager
   var TIKTOK = 'DCQ3VMJC77U8PGS3DNG0'; // pixel "Collaboration Hub" in TikTok Events Manager; empty = TikTok stays off
@@ -25,8 +26,8 @@
   window.aktPixels = function (marketing) { on = !!marketing; if (on) load(); };
   window.aktAd = function (what, type) {
     if (!on || !loaded) return;
-    var p = { content_category: type || 'general' };
-    try { if (META && window.fbq) what === 'contact' ? window.fbq('track', 'Contact', p) : window.fbq('trackCustom', 'SignUpClick', p); } catch (e) { /* never break the page */ }
-    try { if (TIKTOK && window.ttq) window.ttq.track(what === 'contact' ? 'Contact' : 'ClickButton', { description: p.content_category }); } catch (e) { /* never break the page */ }
+    var p = { content_category: what === 'report' ? 'report' : type || 'general' };
+    try { if (META && window.fbq) what === 'contact' ? window.fbq('track', 'Contact', p) : what === 'report' ? window.fbq('track', 'Lead', p) : window.fbq('trackCustom', 'SignUpClick', p); } catch (e) { /* never break the page */ }
+    try { if (TIKTOK && window.ttq) window.ttq.track(what === 'contact' ? 'Contact' : what === 'report' ? 'SubmitForm' : 'ClickButton', { description: p.content_category }); } catch (e) { /* never break the page */ }
   };
 })();

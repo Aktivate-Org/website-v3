@@ -106,6 +106,7 @@ fetch(${JSON.stringify(HUB)}+'/api/public/report-leads',{method:'POST',headers:{
 .then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok){var e=new Error(j.error||'Something went wrong. Please try again.');e.field=j.field;throw e;}return j;});})
 .then(function(j){var done=card.querySelector('[data-done]');done.querySelector('[data-dl]').href=j.url;f.hidden=true;done.hidden=false;done.querySelector('h2').focus({preventScroll:true});card.scrollIntoView({block:'start'});
 try{if(window.gtag)gtag('event','generate_lead',{channel:'report',report:${JSON.stringify(SLUG)}});}catch(e){}
+if(window.aktAd)aktAd('report');
 location.href=j.url;})
 .catch(function(e){btn.disabled=false;btn.textContent='Get the report';if(e.field&&E[e.field]){err(e.field,e.message);E[e.field].focus();}else top.textContent=e instanceof TypeError?'We couldn’t reach our server. Check your connection and try again.':e.message;});
 });})();</script>
