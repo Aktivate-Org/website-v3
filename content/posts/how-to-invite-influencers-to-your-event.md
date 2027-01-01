@@ -78,6 +78,6 @@ If you asked for posts, collect the links and look at the numbers. Here's [how t
 
 ## Let Aktivate handle the list
 
-On Aktivate you set the date, city and fee (or perks), and creators with verified accounts apply. The ones you pick get an entry pass and automatic reminders. At the door you scan their QR code or type their code, and that's when they're paid. Fees for people who don't come are refunded when you ask us after the event.
+On Aktivate you set the date, city and fee (or perks), and creators with verified accounts apply. The ones you pick get an entry pass and automatic reminders. At the door you scan their QR code or type their code, and that's when they're paid. Fees for people who don't come go to your Aktivate wallet 7 days after the event, to spend on your next campaign or withdraw.
 
 [See how events work for businesses](/businesses/events/).
