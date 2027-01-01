@@ -40,9 +40,9 @@ body{margin:0}
 </nav>
 
 <sc-if value="{{creatorsOpen}}" hint-placeholder-val="{{false}}">
-<div role="region" aria-label="Creators menu" style="position: absolute; top: 92px; left: 50%; transform: translateX(-50%); width: min(820px, calc(100% - 32px)); background: #FFFFFF; border-radius: 28px; box-shadow: 0 24px 60px rgba(8,6,17,0.22); padding: 14px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 14px">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 4px; padding: 8px">
-<p style="margin: 4px 12px 8px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #5A566A">Ways to earn</p>
+<div role="region" aria-label="Creators menu" style="position: absolute; top: 92px; left: 50%; transform: translateX(-50%); width: min(1120px, calc(100% - 32px)); background: #FFFFFF; border-radius: 28px; box-shadow: 0 24px 60px rgba(8,6,17,0.22); padding: 14px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 14px">
+<div style="flex: 3 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 4px; padding: 8px">
+<p style="grid-column: 1 / -1; margin: 4px 12px 8px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #5A566A">Ways to earn</p>
 <sc-for list="{{creatorItems}}" as="it" hint-placeholder-count="3">
 <a href="{{it.href}}" style="display: flex; gap: 16px; align-items: flex-start; padding: 14px; border-radius: 18px; text-decoration: none; color: #080611">
 <span aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 16px; background: {{it.bg}}; display: flex; align-items: center; justify-content: center"><img src="{{it.icon}}" alt="" style="width: 26px; height: 26px"></span>
@@ -75,6 +75,8 @@ body{margin:0}
 <div style="flex: 1 1 260px; min-width: 0; background: #080611; color: #FFFFFF; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 6px">
 <p style="margin: 0 0 8px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #9EB3FF">Products</p>
 <a href="Brands.dc.html#collab" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; border-bottom: 1px solid #2A2638">Collaboration Hub <span aria-hidden="true" style="color: #9EB3FF">→</span></a>
+<a href="UgcBusiness.dc.html" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; border-bottom: 1px solid #2A2638">UGC <span aria-hidden="true" style="color: #9EB3FF">→</span></a>
+<a href="EventsBusiness.dc.html" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; border-bottom: 1px solid #2A2638">Events <span aria-hidden="true" style="color: #9EB3FF">→</span></a>
 <a href="SMEs.dc.html#shoplink" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; border-bottom: 1px solid #2A2638">ShopLink <span aria-hidden="true" style="color: #9EB3FF">→</span></a>
 <a href="Agencies.dc.html#reports" style="display: flex; justify-content: space-between; align-items: center; min-height: 44px; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; border-bottom: 1px solid #2A2638">Aktivate Reports <span aria-hidden="true" style="color: #9EB3FF">→</span></a>
 <a href="Pricing.dc.html" style="margin-top: auto; align-self: flex-start; display: flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #00C4BC; color: #080611; text-decoration: none; font-weight: 700; font-size: 14px">See pricing</a>
@@ -109,6 +111,12 @@ body{margin:0}
 </sc-for>
 <p style="margin: 14px 12px 2px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #5A566A">For businesses</p>
 <sc-for list="{{businessItems}}" as="it" hint-placeholder-count="3">
+<a href="{{it.href}}" style="display: flex; gap: 14px; align-items: center; padding: 10px; border-radius: 18px; text-decoration: none; color: #080611; background: #F5F4FA">
+<span aria-hidden="true" style="flex: none; width: 46px; height: 46px; border-radius: 14px; background: {{it.bg}}; display: flex; align-items: center; justify-content: center"><img src="{{it.icon}}" alt="" style="width: 22px; height: 22px"></span>
+<span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 800; font-size: 16px">{{it.title}}</span><span style="display: block; margin-top: 2px; font-size: 13px; line-height: 1.35; color: #5A566A">{{it.short}}</span></span>
+</a>
+</sc-for>
+<sc-for list="{{businessProducts}}" as="it" hint-placeholder-count="2">
 <a href="{{it.href}}" style="display: flex; gap: 14px; align-items: center; padding: 10px; border-radius: 18px; text-decoration: none; color: #080611; background: #F5F4FA">
 <span aria-hidden="true" style="flex: none; width: 46px; height: 46px; border-radius: 14px; background: {{it.bg}}; display: flex; align-items: center; justify-content: center"><img src="{{it.icon}}" alt="" style="width: 22px; height: 22px"></span>
 <span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 800; font-size: 16px">{{it.title}}</span><span style="display: block; margin-top: 2px; font-size: 13px; line-height: 1.35; color: #5A566A">{{it.short}}</span></span>
@@ -155,14 +163,20 @@ function toggle(name) { return function () { self.setState({ menu: menu === name
 var PL = { bg: '#E4DEFF', ink: '#3A1FC2' }, TL = { bg: '#CDF4F2', ink: '#005B57' }, BL = { bg: '#DCE4FF', ink: '#0019C2' };
 var creatorItems = [
 { href: 'CreatorsCampaigns.dc.html', bg: '#5331E8', icon: '/_blob/5b980093d1db7cec7c94c2eda5d7ad4e', title: 'Collaboration Hub', desc: 'Apply to paid brand campaigns and get paid when your content goes live.', short: 'Get paid to post for brands' },
+{ href: 'UgcCreators.dc.html', bg: '#FFD23F', icon: '/_blob/a0c1000000000000000000000000ae01', title: 'UGC', desc: 'Make videos for brands to post. No follower minimum.', short: 'Make videos, no followers needed' },
+{ href: 'EventsCreators.dc.html', bg: '#080611', icon: '/_blob/a0c1000000000000000000000000ae02', title: 'Events', desc: 'Get invited to launches and parties, and paid at the door.', short: 'Get invited, paid at the door' },
 { href: 'CreatorsShopLink.dc.html', bg: '#00C4BC', icon: '/_blob/877fbb618b6ff3d458cc6020eda569d5', title: 'ShopLink', desc: 'Your own storefront link. Earn 10–50% commission on every sale.', short: 'Earn commission on every sale' },
-{ href: 'EngagementCalculator.dc.html', bg: '#FFD23F', icon: '/_blob/aa7f1fb23936e3134a63407a7759f4d5', title: 'Engagement calculator', desc: 'Free tool: check any Instagram or TikTok handle in seconds.', short: 'Free: check your engagement rate' },
+{ href: 'EngagementCalculator.dc.html', bg: '#CDF4F2', icon: '/_blob/aa7f1fb23936e3134a63407a7759f4d5', title: 'Engagement calculator', desc: 'Free tool: check any Instagram or TikTok handle in seconds.', short: 'Free: check your engagement rate' },
 { href: 'Hub.dc.html', bg: '#9EB3FF', icon: '/_blob/fc46e362cf9b5f42457cc2d7b5d6db72', title: 'Creator Hub', desc: 'One dashboard and one wallet for campaigns and shop sales.', short: 'One wallet for everything' }
 ];
 var businessItems = [
 { href: 'Brands.dc.html', bg: '#001FFF', icon: '/_blob/4ef7cd91bd5ebf92fc18932b12e8741d', title: 'Brands', desc: 'Launch creator campaigns at scale and turn creators into a sales channel.', short: 'Campaigns + ShopLink', chips: [Object.assign({ label: 'Collaboration Hub' }, PL), Object.assign({ label: 'ShopLink' }, TL)] },
 { href: 'SMEs.dc.html', bg: '#00C4BC', icon: '/_blob/06dc11c4ddd7e76940afc3761f8b866b', title: 'SMEs', desc: 'Get creators selling your products. Pay commission only when you make a sale.', short: 'ShopLink + Collaboration Hub', chips: [Object.assign({ label: 'ShopLink' }, TL), Object.assign({ label: 'Collaboration Hub' }, PL)] },
 { href: 'Agencies.dc.html', bg: '#080611', icon: '/_blob/12d35a9c3ae1c57e544f74f2bce46973', title: 'Agencies', desc: 'Source creators for every client and send reports they’ll actually read.', short: 'Collaboration Hub + Reports', chips: [Object.assign({ label: 'Collaboration Hub' }, PL), Object.assign({ label: 'Aktivate Reports' }, BL)] }
+];
+var businessProducts = [
+{ href: 'UgcBusiness.dc.html', bg: '#FFD23F', icon: '/_blob/a0c1000000000000000000000000ae01', title: 'UGC', short: 'Videos for your pages and ads' },
+{ href: 'EventsBusiness.dc.html', bg: '#5331E8', icon: '/_blob/a0c1000000000000000000000000ae02', title: 'Events', short: 'Creators at your launch or opening' }
 ];
 return {
 desktop: !mobile,
@@ -178,7 +192,8 @@ sheetClosed: !this.state.sheet,
 burgerLabel: this.state.sheet ? 'Close menu' : 'Open menu',
 toggleSheet: function () { self.setState({ sheet: !self.state.sheet }); },
 creatorItems: creatorItems,
-businessItems: businessItems
+businessItems: businessItems,
+businessProducts: businessProducts
 };
 }
 }

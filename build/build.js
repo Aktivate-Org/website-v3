@@ -19,6 +19,7 @@ const GA_ID = process.env.GA_MEASUREMENT_ID || 'G-97WXZ4BH1S';
 
 const ROUTES = {
   Main: '/', CreatorsCampaigns: '/creators/collaboration-hub/', CreatorsShopLink: '/creators/shoplink/',
+  UgcBusiness: '/businesses/ugc/', EventsBusiness: '/businesses/events/', UgcCreators: '/creators/ugc/', EventsCreators: '/creators/events/',
   Brands: '/brands/', SMEs: '/smes/', Agencies: '/agencies/', Pricing: '/pricing/', About: '/about/',
   Storefront: '/example-shop/', ShopLinkBusiness: '/go/shoplink/', Hub: APP_URL, EngagementCalculator: '/tools/engagement-rate-calculator/', RateCalculator: '/tools/influencer-rate-calculator/', Privacy: '/privacy/', Terms: '/terms/', Refunds: '/refund-policy/',
 };
@@ -28,6 +29,10 @@ const META = {
   CreatorsShopLink: ['ShopLink: turn your link in bio into a store — Aktivate', 'Turn your link in bio into a real store. Earn 10–50% commission on every sale.'],
   Brands: ['Influencer marketing platform for brands in Nigeria, Africa & the Global South — Aktivate', 'Run creator campaigns and turn 50,000+ verified creators across Africa and the Global South into your sales team.'],
   SMEs: ['Influencer marketing for SMEs in Nigeria, pay per sale — Aktivate', 'Get creators selling for your business. Pay commission only when you make a sale.'],
+  UgcBusiness: ['UGC creators for brands in Nigeria, Africa & the Global South — Aktivate', 'Get videos and photos made by creators for your own pages and ads. See samples, approve every piece, and set the fee and usage rights yourself.'],
+  UgcCreators: ['Get paid to make UGC, no followers needed — Aktivate', 'Make videos and photos for brands to use on their pages and ads. No follower minimum: apply with samples and get paid when your work is approved.'],
+  EventsBusiness: ['Invite influencers to your event and pay who shows up — Aktivate', 'Invite creators to your launch, opening or party. Entry passes, plus-ones, reminders and door check-in, with fees paid only when they arrive.'],
+  EventsCreators: ['Paid events for creators: get invited, show up, get paid — Aktivate', 'Apply to brand launches, openings and parties near you. Get an entry pass, bring a plus-one if allowed, and get paid at check-in.'],
   Agencies: ['Influencer sourcing & campaign reports for agencies — Aktivate', 'Source creators for every client and turn post links into client-ready reports.'],
   Pricing: ['Pricing: influencer campaigns, no subscriptions — Aktivate', 'Pay per campaign, per product or per report. No subscriptions.'],
   Storefront: [
@@ -143,7 +148,7 @@ function load(name) {
 
 const comps = { Nav: load('Nav'), Footer: load('Footer') };
 const markets = require('./markets.js');
-const pages = ['Main', 'CreatorsCampaigns', 'CreatorsShopLink', 'EngagementCalculator', 'RateCalculator', 'Brands', 'SMEs', 'Agencies', 'Pricing', 'About', 'Privacy', 'Terms', 'Refunds', 'Storefront', 'ShopLinkBusiness'];
+const pages = ['Main', 'CreatorsCampaigns', 'CreatorsShopLink', 'EngagementCalculator', 'RateCalculator', 'Brands', 'SMEs', 'Agencies', 'Pricing', 'About', 'Privacy', 'Terms', 'Refunds', 'Storefront', 'ShopLinkBusiness', 'UgcBusiness', 'EventsBusiness', 'UgcCreators', 'EventsCreators'];
 
 function headStyles(list) {
   const seen = new Set(); let out = '';

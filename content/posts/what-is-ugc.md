@@ -63,7 +63,7 @@ Many creators do both: a UGC video for a brand's ads, plus a post on their own p
 4. **Order a few variations.** Different hooks and openings let you find the version that sells best.
 5. **Track performance.** Compare UGC against your usual creative in ads and on your pages.
 
-On the [Aktivate Collaboration Hub](https://app.useaktivate.com), you can post a UGC campaign and have verified creators apply with examples of their work.
+On Aktivate, you can [post a UGC campaign](/businesses/ugc/) and have verified creators apply with examples of their work.
 
 ## For creators: how to start doing UGC
 
@@ -72,7 +72,7 @@ You don't need a big following to make UGC. You need to make videos that look na
 1. **Make a few sample videos** with products you already own, in different styles: an unboxing, a review, a tutorial.
 2. **Build a simple portfolio**, such as a pinned highlight, a Google Drive folder or a page with your best samples.
 3. **Learn the basics:** good natural light, clear audio, a strong first two seconds, text on screen, and vertical framing.
-4. **Pitch brands directly**, and apply to UGC campaigns on the [Collaboration Hub](https://app.useaktivate.com).
+4. **Pitch brands directly**, and [apply to UGC campaigns on Aktivate](/creators/ugc/), which have no follower minimum.
 5. **Price per video, plus usage.** Charge separately for raw footage, extra hooks, and the right to use your video in paid ads, and for how long.
 
 Not sure what to charge? Our [influencer rate calculator](/tools/influencer-rate-calculator/?country=NG) is a good starting point, and you can add a usage fee on top for ads.

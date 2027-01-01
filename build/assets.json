@@ -198,5 +198,13 @@
  "aa7f1fb23936e3134a63407a7759f4d5": {
   "src": "src/assets/i-gauge.svg",
   "out": "i-gauge.svg"
+ },
+ "a0c1000000000000000000000000ae01": {
+  "src": "src/assets/i-ugc.svg",
+  "out": "i-ugc.svg"
+ },
+ "a0c1000000000000000000000000ae02": {
+  "src": "src/assets/i-event.svg",
+  "out": "i-event.svg"
  }
 }
